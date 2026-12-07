@@ -23,6 +23,26 @@
         ]
       },
       {
+        "name": "Mgread.io",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mgreadio",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.en.mgreadio-106011.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.en.mgreadio.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106011,
+        "versionName": "1.6.11",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 15083818169656208,
+            "name": "Mgread.io",
+            "language": "en",
+            "homeUrl": "https://mgread.io"
+          }
+        ]
+      },
+      {
         "name": "LeerCapitulo",
         "packageName": "eu.kanade.tachiyomi.extension.es.leercapitulo",
         "resources": {
