@@ -11,3 +11,5 @@
 - `eu.kanade.tachiyomi.extension.en.mgreadio` — [código do módulo](https://github.com/code-by-alef/minhas-extensoes/tree/main/src/en/mgreadio), baseada no projeto [Keiyoushi](https://github.com/keiyoushi/extensions-source), licença Apache 2.0. O APK é distribuído dentro de um JAR para o TsukiMix.
 
 - `eu.kanade.tachiyomi.extension.en.mangarawclub` — [código do módulo](https://github.com/code-by-alef/minhas-extensoes/tree/main/src/en/mangarawclub), baseada no projeto [Keiyoushi](https://github.com/keiyoushi/extensions-source), licença Apache 2.0. O APK é distribuído dentro de um JAR para o TsukiMix.
+
+- `eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal` — [código do módulo](https://github.com/code-by-alef/minhas-extensoes/tree/main/src/es/zonatmoorgunoriginal), baseada no projeto [Keiyoushi](https://github.com/keiyoushi/extensions-source), licença Apache 2.0. O APK é distribuído dentro de um JAR para o TsukiMix.

@@ -121,6 +121,26 @@
             "homeUrl": "https://manhwaweb.com"
           }
         ]
+      },
+      {
+        "name": "ZonaTMO.org (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal-106005.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 7391754027638645731,
+            "name": "ZonaTMO.org (unoriginal)",
+            "language": "es",
+            "homeUrl": "https://zonatmo.org"
+          }
+        ]
       }
     ]
   }
