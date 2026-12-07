@@ -83,6 +83,26 @@
         ]
       },
       {
+        "name": "LeerMangaEsp",
+        "packageName": "eu.kanade.tachiyomi.extension.es.leermangaesp",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.leermangaesp-106001.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.leermangaesp.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 8196066207928937350,
+            "name": "LeerMangaEsp",
+            "language": "es",
+            "homeUrl": "https://mangalect.org"
+          }
+        ]
+      },
+      {
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
