@@ -143,6 +143,26 @@
         ]
       },
       {
+        "name": "Olympus Scanlation",
+        "packageName": "eu.kanade.tachiyomi.extension.es.olympusscanlation",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.olympusscanlation-106005.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.olympusscanlation.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": 1596411039134168890,
+            "name": "Olympus Scanlation",
+            "language": "es",
+            "homeUrl": "https://olympusxyz.com"
+          }
+        ]
+      },
+      {
         "name": "ZonaTMO.org (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal",
         "resources": {
