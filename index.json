@@ -23,6 +23,26 @@
         ]
       },
       {
+        "name": "MangaGeko",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangarawclub",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.en.mangarawclub-106002.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.en.mangarawclub.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106002,
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 734865402529567092,
+            "name": "MangaGeko",
+            "language": "en",
+            "homeUrl": "https://www.mgeko.cc"
+          }
+        ]
+      },
+      {
         "name": "Mgread.io",
         "packageName": "eu.kanade.tachiyomi.extension.en.mgreadio",
         "resources": {
