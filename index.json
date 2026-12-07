@@ -21,6 +21,26 @@
             "homeUrl": "https://hiperdex.tv"
           }
         ]
+      },
+      {
+        "name": "Manga Crab",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.mangacrab-106026.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.mangacrab.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106026,
+        "versionName": "1.6.26",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": 6167683270485370369,
+            "name": "Manga Crab",
+            "language": "es",
+            "homeUrl": "https://es.mangacrab.org"
+          }
+        ]
       }
     ]
   }
