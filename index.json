@@ -61,6 +61,26 @@
             "homeUrl": "https://es.mangacrab.org"
           }
         ]
+      },
+      {
+        "name": "ManhwaWeb",
+        "packageName": "eu.kanade.tachiyomi.extension.es.manhwaweb",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.manhwaweb-106017.jar",
+          "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106017,
+        "versionName": "1.6.17",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 5943212552955476721,
+            "name": "ManhwaWeb",
+            "language": "es",
+            "homeUrl": "https://manhwaweb.com"
+          }
+        ]
       }
     ]
   }
