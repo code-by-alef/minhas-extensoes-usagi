@@ -106,12 +106,12 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.mangacrab-106026.jar",
+          "jarUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/jar/eu.kanade.tachiyomi.extension.es.mangacrab-106027.jar",
           "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes-usagi/main/icon/eu.kanade.tachiyomi.extension.es.mangacrab.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106026,
-        "versionName": "1.6.26",
+        "versionCode": 106027,
+        "versionName": "1.6.27",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
