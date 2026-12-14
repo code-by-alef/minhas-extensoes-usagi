@@ -1,0 +1,24 @@
+{
+  "eu.kanade.tachiyomi.extension.en.mgreadio": {
+    "apkSha256": "c8832321134c731bfe328b427ab2e48036dc12b53306d44c5111a4b5a41fbedc",
+    "code": 106013,
+    "components": [
+      "core",
+      "lib-multisrc/initmanga",
+      "lib/i18n",
+      "src/en/mgreadio"
+    ],
+    "hashes": {
+      "apk": "d7ec4c3340eb08038d1fbaf43476482267e5a1b009a98e0dd0fc0bc07a602059",
+      "jar": "2cd86c6ff29969486c09983e10549753feb9e41706ab402198b4a7e5e8c7865b"
+    },
+    "ids": [
+      "15083818169656208"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-en.mgreadio-v1.6.13.apk",
+    "source": "755aba3059995425eeab7353ea83990c944e5032",
+    "tag": "755aba3-1"
+  }
+}
